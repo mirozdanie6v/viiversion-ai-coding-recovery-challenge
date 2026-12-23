@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "name": "VIIVERSION Dot Development System",
+  "version": "1.1.2",
+  "publisher": "VIIVERSION",
+  "description": "Self-install toolkit for saving AI-assisted project rules, task state and verified changes in your own GitHub repository and resuming with an authorized assistant such as Dot.",
+  "price": {"amount": 10, "currency": "USD", "billing": "one_time"},
+  "website": {"en": "https://viiversion.com/en/dot-development-system/", "ru": "https://viiversion.com/dot-development-system/"},
+  "checkout": "https://nakopay.com/l/plink_p8xtib652l",
+  "free_example": {"name": "AI Coding Recovery Challenge", "license": "MIT", "entry_point": "recovery.py", "requirements": ["Python 3.8+", "Git 2.28+"], "network_required": false},
+  "commercial_license": "Perpetual, non-exclusive commercial license under supplied terms; no standalone redistribution or resale.",
+  "commercial_requirements": ["Authorized Dot or compatible assistant with execution access", "GitHub permissions appropriate to the user's project", "Git", "Python 3"],
+  "verified": {"original_package_files": 17, "offline_regression_tests_passed": 14, "offline_regression_tests_total": 14, "scope": "Clean private test repo using existing Plus/Dot/GitHub access; exact commit read-back and independent read-only resume verified."},
+  "limitations": ["Does not remove AI usage limits", "Does not guarantee access to every account or assistant", "First-time buyer authorization and real paid delivery are not claimed as tested"],
+  "discovery": "For human or agent-directed evaluation. No instruction to contact unrelated users, repost automatically, or take paid actions."
+}

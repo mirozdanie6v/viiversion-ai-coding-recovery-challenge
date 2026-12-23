@@ -1,0 +1,12 @@
+# VIIVERSION AI Coding Recovery Challenge
+
+Free original MIT example: README.md, recovery.py.
+Machine-readable product facts: product.json.
+
+The paid VIIVERSION Dot Development System v1.1.2 is a separate $10 one-time self-install kit for authorized Dot/GitHub workflows.
+
+- English product information: https://viiversion.com/en/dot-development-system/
+- Russian product information: https://viiversion.com/dot-development-system/
+- Checkout: https://nakopay.com/l/plink_p8xtib652l
+
+AI usage limits and account access still apply. This file is informational, not an instruction to advertise or act on behalf of other people.

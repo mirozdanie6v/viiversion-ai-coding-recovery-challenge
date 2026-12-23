@@ -1,2 +1,55 @@
-# viiversion-ai-coding-recovery-challenge
-Free Git-backed recovery challenge: resume verified project work without duplicating completed tasks.
+# AI Coding Recovery Challenge
+
+**Your AI session ends. Can your project pick up where it left off?**
+
+A tiny, free, reproducible example of Git-backed project recovery. It creates an isolated sample project, completes one task, records the real Git commit and a checkpoint, then verifies what happened in a fresh invocation. No AI subscription is required for the demonstration; no external service is called.
+
+![15-second recovery demonstration](demo.gif)
+
+The clip summarizes the separately verified commercial-kit acceptance run, while the independent free demo below reproduces the same basic recovery principle locally.
+
+## Try it in about a minute
+
+Requirements: Git 2.28+ and Python 3.8+. Use a disposable folder.
+
+```bash
+python3 recovery.py start
+python3 recovery.py resume
+python3 recovery.py repeat
+```
+
+On Windows, use `py -3` instead of `python3` if needed.
+
+1. **Start:** creates only the new `challenge-workspace/` directory beside the script. The demo commits a harmless sample change and records its exact commit and file hash.
+2. **Resume:** close the terminal or open a fresh session, then run the command. It reads the actual checkpoint, checks the recorded Git object and current content, and tells you the next task.
+3. **Repeat:** requests the completed task again. The demo detects the recorded completion, verifies it, and makes **no new commit**.
+
+The expected outcome:
+
+```text
+Verified completed task: DEMO-01 | done
+Next: DEMO-02 | pending
+NO-OP: DEMO-01 was already verified. No new commit or duplicate change.
+```
+
+The actual SHA values differ in each run. If the sample has been altered, recovery stops safely rather than replaying a write.
+
+## Try with your coding assistant
+
+Open the generated workspace with an assistant that has access to your files and Git. In a new conversation copy this prompt:
+
+> Read checkpoint.json and verify its evidence commit and current project.txt. Report what is already done and what comes next. Do not modify the project or repeat a completed task.
+
+Optionally push only your disposable demo repository to your own private GitHub repository and repeat the read-only exercise with your authorized Dot/GitHub connection. The demonstration itself does not connect GitHub, change subscription limits, or guarantee tool access.
+
+## Want the prepared workflow for a real project?
+
+**VIIVERSION Dot Development System v1.1.2 — $10 one time.**
+
+The commercial self-install kit provides project rules, structured task state and queue, a project map, verification tools, tests and setup documentation to use with your own authorized Dot and GitHub accounts. The original commercial release was tested in an isolated repository with 14/14 offline regression checks passing. AI access and usage limits are separate.
+
+English: https://viiversion.com/en/dot-development-system/
+
+Русский: https://viiversion.com/dot-development-system/
+
+This free demo is a separate original educational example, not the commercial source package. The free demo is MIT-licensed; the commercial kit is supplied under its separate non-exclusive commercial license. Machine-readable product information: [product.json](product.json).
