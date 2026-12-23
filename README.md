@@ -50,6 +50,8 @@ Optionally push only your disposable demo repository to your own private GitHub 
 
 Download the `SKILL.md` and place it in a directory named `git-checkpoint-recovery` under the skills location documented by your compatible assistant. Alternatively, open the file and give its contents to an assistant as instructions for a read-only recovery check. Ask: "Verify the current project's Git checkpoint and report the next task without making changes."
 
+Browse the public skill in [Askill](https://askill.sh/skills/gh/mirozdanie6v/viiversion-ai-coding-recovery-challenge/@git-checkpoint-recovery), which indexes the same free MIT skill. You can inspect its source before installing; the canonical source is this GitHub repository.
+
 ## Want the prepared workflow for a real project?
 
 **VIIVERSION Dot Development System v1.1.2 — $10 one time.**
