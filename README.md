@@ -42,6 +42,12 @@ Open the generated workspace with an assistant that has access to your files and
 
 Optionally push only your disposable demo repository to your own private GitHub repository and repeat the read-only exercise with your authorized Dot/GitHub connection. The demonstration itself does not connect GitHub, change subscription limits, or guarantee tool access.
 
+## Free read-only Agent Skill
+
+[Git checkpoint recovery](skills/git-checkpoint-recovery/SKILL.md) is a standalone MIT-licensed skill for validating committed checkpoints and deciding what to resume after a session interruption. It does not write files, run the next task, perform purchases, or require a paid service.
+
+Download the `SKILL.md` and place it in a directory named `git-checkpoint-recovery` under the skills location documented by your compatible assistant. Alternatively, open the file and give its contents to an assistant as instructions for a read-only recovery check. Ask: "Verify the current project's Git checkpoint and report the next task without making changes."
+
 ## Want the prepared workflow for a real project?
 
 **VIIVERSION Dot Development System v1.1.2 — $10 one time.**
