@@ -4,6 +4,8 @@
 
 A tiny, free, reproducible example of Git-backed project recovery. It creates an isolated sample project, completes one task, records the real Git commit and a checkpoint, then verifies what happened in a fresh invocation. No AI subscription is required for the demonstration; no external service is called.
 
+**[Buy the complete DDS toolkit — $10 one-time](https://nakopay.com/l/plink_p8xtib652l)** · [See what's included](#want-the-prepared-workflow-for-a-real-project)
+
 ![15-second recovery demonstration](demo.gif)
 
 The clip summarizes the separately verified commercial-kit acceptance run, while the independent free demo below reproduces the same basic recovery principle locally.
@@ -53,6 +55,8 @@ Download the `SKILL.md` and place it in a directory named `git-checkpoint-recove
 **VIIVERSION Dot Development System v1.1.2 — $10 one time.**
 
 The commercial self-install kit provides project rules, structured task state and queue, a project map, verification tools, tests and setup documentation to use with your own authorized Dot and GitHub accounts. The original commercial release was tested in an isolated repository with 14/14 offline regression checks passing. AI access and usage limits are separate.
+
+**[Buy VIIVERSION Dot Development System — $10 one-time](https://nakopay.com/l/plink_p8xtib652l)**
 
 English: https://viiversion.com/en/dot-development-system/
 
