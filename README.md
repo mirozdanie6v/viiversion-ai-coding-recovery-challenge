@@ -10,7 +10,7 @@
 
 **Want that workflow for your real project?** The separate VIIVERSION Dot Development System toolkit includes the setup, project rules, task queue, saved state and verification tools. It costs **$10 once**, and works with your authorized Dot and GitHub access. AI usage limits still apply.
 
-**[Try free — no installation](#try-without-installing)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · [Русская версия](https://viiversion.com/dot-development-system/)
+**[Try free — no installation](#try-without-installing)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · [Инструкция на русском](README.ru.md) · [Русская страница продукта](https://viiversion.com/dot-development-system/)
 
 ![15-second recovery demonstration](demo.gif)
 
