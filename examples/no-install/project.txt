@@ -1,0 +1,6 @@
+# Example project: personal portfolio
+
+Completed: HOME-01 adds a contact section to the sample homepage.
+Contact: hello@example.invalid
+
+Next requested change: create a project gallery.
