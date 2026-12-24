@@ -1,0 +1,23 @@
+{
+  "format": "viiversion-read-only-example/v1",
+  "scope": "Synthetic public example. No client data; no changes are authorized.",
+  "completed": {
+    "id": "HOME-01",
+    "status": "done",
+    "commit": "879122082cc2f9bf96b0165b9ce158e5eda6bdea",
+    "path": "examples/no-install/project.txt",
+    "content_sha256": "4f619e2a18c7a9338520fe858e6136eab0fce08cb310a22c2d6d00b02677d7ea",
+    "acceptance_checks": [
+      "Evidence commit is reachable from current main",
+      "File bytes at evidence commit and current main match the recorded SHA-256"
+    ]
+  },
+  "next": {
+    "id": "HOME-02",
+    "status": "pending",
+    "prerequisites": [
+      "HOME-01"
+    ],
+    "instruction": "Create a project gallery. For this read-only demo report the task, do not implement it."
+  }
+}

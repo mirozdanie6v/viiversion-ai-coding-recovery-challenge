@@ -1,5 +1,10 @@
 # Free skill changelog
 
+## 1.1.1 — 2026-12-24
+
+- Added a no-install synthetic portfolio checkpoint with a real evidence commit and SHA-256, plus a ready-to-copy read-only exercise for assistants with authorized GitHub access.
+- Clarified the free skill's scope and the optional $10 whole-project setup toolkit. No paid component, automatic promotion, or account access is required for inspecting the free example.
+
 ## 1.1.0 — 2026-12-24
 
 A read-only workflow improvement to the independently licensed **git-checkpoint-recovery** skill. The demo program itself is unchanged.

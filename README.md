@@ -10,13 +10,23 @@
 
 **Want that workflow for your real project?** The separate VIIVERSION Dot Development System toolkit includes the setup, project rules, task queue, saved state and verification tools. It costs **$10 once**, and works with your authorized Dot and GitHub access. AI usage limits still apply.
 
-**[Try the free demo](#try-it-in-about-a-minute)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · [Русская версия](https://viiversion.com/dot-development-system/)
+**[Try free — no installation](#try-without-installing)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · [Русская версия](https://viiversion.com/dot-development-system/)
 
 ![15-second recovery demonstration](demo.gif)
 
 The clip summarizes the separately verified commercial-kit acceptance run, while the independent free demo below reproduces the same basic recovery principle locally.
 
-**Free skill update v1.1.0:** [What's new](CHANGELOG.md) · [Direct SKILL.md download](https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/skills/git-checkpoint-recovery/SKILL.md)
+**Free skill update v1.1.1:** [What's new](CHANGELOG.md) · [Direct SKILL.md download](https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/skills/git-checkpoint-recovery/SKILL.md)
+
+## Try without installing
+
+Already using an assistant that can read public GitHub repositories? Copy this request into it:
+
+> Use the public synthetic checkpoint at https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/examples/no-install/checkpoint.json. Resolve the repository's current main HEAD, verify that HOME-01's evidence commit is an ancestor, and compare the exact project file bytes at that commit and HEAD against the recorded SHA-256. Report the last verified task, the next pending task, and whether repeating HOME-01 would be a no-op. Read only, do not modify or execute anything. If authorized read access or a hash/ancestry check is unavailable, report the specific unverified check rather than guessing.
+
+**What should you see?** If the checks succeed: HOME-01 (contact section) completed; HOME-02 (gallery) pending; request to redo HOME-01: NO-OP. The sample has a real Git evidence commit and recorded file hash, not a mock response. You can [inspect the checkpoint](examples/no-install/checkpoint.json) and [sample project](examples/no-install/project.txt) yourself. The assistant must have GitHub read access and the required read-only checks; no paid toolkit is required for this example.
+
+**Want the same workflow for your own project?** The free skill checks existing checkpoints. The [full setup kit ($10)](https://viiversion.com/en/dot-development-system/) provides the files and instructions to set up project state, tasks and verification on your own authorized Dot and GitHub accounts.
 
 ## Try it in about a minute
 

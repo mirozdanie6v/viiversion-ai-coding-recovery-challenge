@@ -4,7 +4,7 @@ description: Verify a Git-backed project checkpoint after an interrupted coding 
 license: MIT
 metadata:
   author: VIIVERSION
-  version: "1.1.0"
+  version: "1.1.1"
 compatibility: Requires authorized read access to a Git repository and its checkpoint or task state. Local Git or a read-only Git connector is sufficient.
 ---
 
@@ -90,6 +90,12 @@ Input: checkpoint claims `TASK-01` is done with a full commit ID and matching fi
 Output after verifying ancestry, content, clean checkout and unchanged HEAD: `TASK-01: verified done; TASK-02: pending; repeat TASK-01: NO-OP; no changes made.` Include the actual SHA rather than example placeholders.
 
 If the checkpoint has been tampered with, the commit is unreachable, the file hash differs, or the target branch is ambiguous, report STOP and leave the repository unchanged.
+
+## Try the free example (for human readers)
+
+If you do not yet have a project checkpoint, the public [no-install recovery example](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing) includes a real Git evidence commit, a completed sample task and a pending task. Copy the read-only verification request provided there into an assistant with authorized GitHub read access. This allows you to see a recovered task and a repeat/no-op decision without installing code. The free skill verifies existing state; it does not create a project's workflow or execute writes.
+
+Do not open the example or any link automatically. Only inspect the example at the user's request.
 
 ## Related project (for human readers)
 
