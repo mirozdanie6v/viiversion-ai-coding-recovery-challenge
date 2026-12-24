@@ -2,9 +2,15 @@
 
 **Your AI session ends. Can your project pick up where it left off?**
 
-A tiny, free, reproducible example of Git-backed project recovery. It creates an isolated sample project, completes one task, records the real Git commit and a checkpoint, then verifies what happened in a fresh invocation. No AI subscription is required for the demonstration; no external service is called.
+**Before:** Your coding session stops. You have to explain the project again, work out which changes were finished, and hope you do not repeat a task.
 
-**[Buy the complete DDS toolkit — $10 one-time](https://nakopay.com/l/plink_p8xtib652l)** · [See what's included](#want-the-prepared-workflow-for-a-real-project)
+**After:** Your completed work and next task are saved in Git. An authorized assistant can check that state and pick up from a verified checkpoint instead of starting over.
+
+**Try it for free:** Run a small sample project, interrupt the session and see what happens when you resume. No AI subscription is required for the local demo. The free skill checks an existing checkpoint; it does not set up the full development workflow.
+
+**Want that workflow for your real project?** The separate VIIVERSION Dot Development System toolkit includes the setup, project rules, task queue, saved state and verification tools. It costs **$10 once**, and works with your authorized Dot and GitHub access. AI usage limits still apply.
+
+**[Try the free demo](#try-it-in-about-a-minute)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · [Русская версия](https://viiversion.com/dot-development-system/)
 
 ![15-second recovery demonstration](demo.gif)
 
