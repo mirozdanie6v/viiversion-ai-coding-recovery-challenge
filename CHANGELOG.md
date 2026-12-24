@@ -1,5 +1,11 @@
 # Free skill changelog
 
+## 1.2.0 — 2026-12-24
+
+- Added a standalone read-only first check for an AI result on an explicitly supplied artifact or repository, even without a checkpoint.
+- Report evidence per acceptance criterion: Verified / Not verified / Missing. Do not infer external results from file contents or screenshots.
+- Added beginner copy-and-paste quick starts in both languages and an optional human-facing link to the full setup. Git recovery remains read-only and unchanged; no new permissions, scripts or dependencies.
+
 ## 1.1.1 — 2026-12-24
 
 - Added a no-install synthetic portfolio checkpoint with a real evidence commit and SHA-256, plus a ready-to-copy read-only exercise for assistants with authorized GitHub access.

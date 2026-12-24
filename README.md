@@ -16,7 +16,17 @@
 
 The clip summarizes the separately verified commercial-kit acceptance run, while the independent free demo below reproduces the same basic recovery principle locally.
 
-**Free skill update v1.1.1:** [What's new](CHANGELOG.md) · [Direct SKILL.md download](https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/skills/git-checkpoint-recovery/SKILL.md)
+**Free skill update v1.2.0:** [What's new](CHANGELOG.md) · [Direct SKILL.md download](https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/skills/git-checkpoint-recovery/SKILL.md)
+
+## First check: Did the AI actually finish my task?
+
+**Even if you have never set up a GitHub checkpoint**, upload the result your assistant produced (a file or screenshot), then ask:
+
+> Check the output I attached against what I asked for. Tell me what you actually verified, what is missing, and what I should do next. Do not change anything or claim that external tests or a deployment passed without evidence.
+
+The free skill can guide this read-only check of an actual artifact; the assistant must be able to read it. It cannot reconstruct an unavailable project or verify invisible actions. If you have GitHub access, the example below also lets you verify a real checkpoint and continue a project safely.
+
+**[Try the full $10 toolkit](https://viiversion.com/en/dot-development-system/?utm_source=agent_skill&utm_medium=referral&utm_campaign=dds_free_recovery)** · [20 free tester places — apply while open](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1).
 
 ## Try without installing
 
