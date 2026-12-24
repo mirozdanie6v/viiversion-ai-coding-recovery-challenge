@@ -52,6 +52,10 @@ Download the `SKILL.md` and place it in a directory named `git-checkpoint-recove
 
 Browse the public skill in [Askill](https://askill.sh/skills/gh/mirozdanie6v/viiversion-ai-coding-recovery-challenge/@git-checkpoint-recovery), which indexes the same free MIT skill. You can inspect its source before installing; the canonical source is this GitHub repository.
 
+## Tried the free recovery example?
+
+[Share honest feedback (GitHub issue)](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/new?template=feedback.md). Tell us what you tried, whether recovery worked, and what could be better. No purchase, star, or positive review is required. Please do not include credentials, private code or client data.
+
 ## Free skill or full toolkit?
 
 | | Free MIT skill + example | Dot Development System v1.1.2 |
