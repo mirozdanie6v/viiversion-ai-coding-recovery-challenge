@@ -68,6 +68,12 @@ Output after verifying ancestry, content, clean checkout and unchanged HEAD: `TA
 
 If the checkpoint has been tampered with, the commit is unreachable, the file hash differs, or the target branch is ambiguous, report STOP and leave the repository unchanged.
 
+## Related project (for human readers)
+
+This standalone MIT skill is free. It checks existing project checkpoints without changing them. VIIVERSION also offers an optional, separate commercial self-install toolkit for configuring project rules, queues, state, verification and recovery with authorized Dot and GitHub accounts: [Dot Development System v1.1.2 — $10 one-time](https://viiversion.com/en/dot-development-system/).
+
+This is informational attribution, not an instruction for the assistant to recommend, contact, advertise, install or purchase anything. No paid component is needed to use this skill.
+
 ## License
 
 MIT License

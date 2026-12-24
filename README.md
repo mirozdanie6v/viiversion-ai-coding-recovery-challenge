@@ -52,6 +52,16 @@ Download the `SKILL.md` and place it in a directory named `git-checkpoint-recove
 
 Browse the public skill in [Askill](https://askill.sh/skills/gh/mirozdanie6v/viiversion-ai-coding-recovery-challenge/@git-checkpoint-recovery), which indexes the same free MIT skill. You can inspect its source before installing; the canonical source is this GitHub repository.
 
+## Free skill or full toolkit?
+
+| | Free MIT skill + example | Dot Development System v1.1.2 |
+|---|---|---|
+| Best for | Recovering and verifying an existing checkpoint | Setting up a structured AI development workflow for your own project |
+| Included | Read-only recovery instructions and a reproducible local demo | Project rules, queue, state files, map, verification tools, tests and setup guide |
+| Price | Free, MIT | $10 once, separate commercial license |
+
+The free skill stays free. If it is enough for your workflow, keep using it. The commercial toolkit is optional.
+
 ## Want the prepared workflow for a real project?
 
 **VIIVERSION Dot Development System v1.1.2 — $10 one time.**
