@@ -10,11 +10,15 @@ A tiny, free, reproducible example of Git-backed project recovery. It creates an
 
 The clip summarizes the separately verified commercial-kit acceptance run, while the independent free demo below reproduces the same basic recovery principle locally.
 
+**Free skill update v1.1.0:** [What's new](CHANGELOG.md) · [Direct SKILL.md download](https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/skills/git-checkpoint-recovery/SKILL.md)
+
 ## Try it in about a minute
 
 Requirements: Git 2.28+ and Python 3.8+. Use a disposable folder.
 
 ```bash
+git clone https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge.git
+cd viiversion-ai-coding-recovery-challenge
 python3 recovery.py start
 python3 recovery.py resume
 python3 recovery.py repeat
@@ -35,6 +39,10 @@ NO-OP: DEMO-01 was already verified. No new commit or duplicate change.
 ```
 
 The actual SHA values differ in each run. If the sample has been altered, recovery stops safely rather than replaying a write.
+
+## See a real recovery failure (optional)
+
+Inside the disposable sample only, edit `challenge-workspace/project.txt` in a text editor: add a line and save. Run `python3 recovery.py resume` (Windows: `py -3 recovery.py resume`). The expected result is `STOP: Evidence does not match current content. Do not retry blindly.` The demo should not perform another commit or overwrite your edit. For another clean run, clone into a new disposable directory; do not reset a real project.
 
 ## Try with your coding assistant
 
