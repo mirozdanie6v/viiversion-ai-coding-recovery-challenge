@@ -12,6 +12,8 @@
 
 **[Try free — no installation](#try-without-installing)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · [Инструкция на русском](README.ru.md) · [Русская страница продукта](https://viiversion.com/dot-development-system/)
 
+> 🎁 **20 free full-toolkit licenses for testers.** The first 20 eligible applicants can receive the complete $10 Dot Development System kit at no charge, with installation instructions delivered privately. [Apply for a free tester license](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1). No payment or card is required. The MIT demo remains free for everyone.
+
 ![15-second recovery demonstration](demo.gif)
 
 The clip summarizes the separately verified commercial-kit acceptance run, while the independent free demo below reproduces the same basic recovery principle locally.
@@ -26,7 +28,7 @@ The clip summarizes the separately verified commercial-kit acceptance run, while
 
 The free skill can guide this read-only check of an actual artifact; the assistant must be able to read it. It cannot reconstruct an unavailable project or verify invisible actions. If you have GitHub access, the example below also lets you verify a real checkpoint and continue a project safely.
 
-**[Try the full $10 toolkit](https://viiversion.com/en/dot-development-system/?utm_source=agent_skill&utm_medium=referral&utm_campaign=dds_free_recovery)** · [20 free tester places — apply while open](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1).
+**[Try the full $10 toolkit](https://viiversion.com/en/dot-development-system/?utm_source=agent_skill&utm_medium=referral&utm_campaign=dds_free_recovery)**.
 
 ## Try without installing
 
