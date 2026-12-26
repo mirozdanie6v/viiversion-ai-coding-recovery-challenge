@@ -72,6 +72,10 @@ The actual SHA values differ in each run. If the sample has been altered, recove
 
 Inside the disposable sample only, edit `challenge-workspace/project.txt` in a text editor: add a line and save. Run `python3 recovery.py resume` (Windows: `py -3 recovery.py resume`). The expected result is `STOP: Evidence does not match current content. Do not retry blindly.` The demo should not perform another commit or overwrite your edit. For another clean run, clone into a new disposable directory; do not reset a real project.
 
+## Reproduce the verification
+
+Run `python -m unittest discover -s tests -v` for the automated offline acceptance suite, or `python benchmark_recovery.py --trials 5` for a timed synthetic checkpoint run. [Test scope and measured local results](TESTING.md). No separate account or paid service is used.
+
 ## Try with your coding assistant
 
 Open the generated workspace with an assistant that has access to your files and Git. In a new conversation copy this prompt:

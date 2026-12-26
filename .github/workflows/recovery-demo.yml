@@ -1,0 +1,25 @@
+name: Recovery example checks
+on:
+  pull_request:
+    paths: ['recovery.py', 'tests/**', 'benchmark_recovery.py', 'TESTING.md', '.github/workflows/recovery-demo.yml']
+  push:
+    branches: [main]
+    paths: ['recovery.py', 'tests/**', 'benchmark_recovery.py', 'TESTING.md', '.github/workflows/recovery-demo.yml']
+permissions:
+  contents: read
+concurrency:
+  group: recovery-example-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify recovery invariants
+        run: python -m unittest discover -s tests -v
+      - name: Measure synthetic local checkpoint demo
+        run: python benchmark_recovery.py --trials 5
