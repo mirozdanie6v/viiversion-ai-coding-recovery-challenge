@@ -3,7 +3,7 @@
   "name": "VIIVERSION Dot Development System",
   "version": "1.1.2",
   "publisher": "VIIVERSION",
-  "description": "Self-install toolkit for saving AI-assisted project rules, task state and verified changes in your own GitHub repository and resuming with an authorized assistant such as Dot.",
+  "description": "VIIVERSION's development system for Dot, supporting code, websites, integrations and parallel project work with durable state and verifiable results in the user's own GitHub.",
   "price": {
     "amount": 10,
     "currency": "USD",
@@ -50,6 +50,18 @@
     "free_license_limit": 20,
     "availability_api": "https://dds.viiversion.com/api/v1/free/status",
     "verified_scope": "Owner account pilot: 38/38 exact file readback, first scoped Dot task and independent state resume. External buyer acceptance remains a separate release gate.",
-    "details": "https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1"
+    "details": "https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1",
+    "paid_checkout": {
+      "entry_point": "https://dds.viiversion.com/",
+      "price": {
+        "amount": 10,
+        "currency": "USD",
+        "billing": "one_time"
+      },
+      "available_after_free_licenses_allocated": true,
+      "activation": "verified NakoPay payment bound to authenticated GitHub account",
+      "verification": "NakoPay sandbox paid readback and signed live synthetic webhook passed; first real paid customer remains unverified"
+    },
+    "github_app": "https://github.com/apps/viiversion-dds-installer"
   }
 }
