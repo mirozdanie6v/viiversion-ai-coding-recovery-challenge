@@ -13,6 +13,7 @@
 **[Try free — no installation](#try-without-installing)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · [Инструкция на русском](README.ru.md) · [Русская страница продукта](https://viiversion.com/dot-development-system/)
 
 > 🎁 **20 free developer licenses · new web installer.** [Open DDS and see live availability](https://dds.viiversion.com/). The v1.2 early-access wizard guides GitHub setup, isolated repository installation, verified Git commit and first Dot task. [Early-access details](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1). No payment or card required; the free MIT recovery skill remains separate and free for everyone.
+> After DDS20 is allocated, the same installer provides a $10 NakoPay checkout with verified account-bound activation. [Public GitHub App](https://github.com/apps/viiversion-dds-installer) · [Product page](https://viiversion.com/en/dot-development-system/).
 
 ![15-second recovery demonstration](demo.gif)
 
